@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/banihas), committed here a
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Top Performing Models](./practice/sql/top-performing-models) | SQL | Easy | 2026-11-23 |
 | [The Address Surgeon](./practice/python/the-address-surgeon) | Python | Easy | 2026-10-12 |
 
 <!-- datadriven:index:end -->
